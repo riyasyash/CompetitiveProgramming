@@ -23,3 +23,6 @@ This repo contains the implementations of different data structures and solution
 #### [Search](Searching)
 * [Linear Serach](Searching/linear_search.py)
 * [Binary Search](Searching/BinarySearch.py)
+
+#### [Arrays](DSA/Arrays)
+* [Trapping Rain Water](DSA/Arrays/trapping_rain_water.py)
